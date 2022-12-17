@@ -13,4 +13,4 @@ Calls to the logger are serialized into a single thread which will write things 
 The birch engine is the heart of the logger and coordinates tasks between the logger and the network.
 
 ## Disk
-Typically, logs are written to a **current** file until it's time to rotate the log file. When we rotate the file, we pause writing, move the file to the current timestamp and create a new **current** file. As the engine progresses, it will pick up the files and deliver them back to the server so it can be processed and drained to the drains you've setup. If there are periods without internet connectivity, the logs stay on disk up to 3 days.
+Typically, logs are written to a **current** file until it's time to rotate the log file. When we rotate the file, we pause writing, move the file to the current timestamp and create a new **current** file. As the engine progresses, it will pick up the files and deliver them back to the server so it can be processed and drain to the drains you've setup. If there are periods without internet connectivity, the logs stay on disk up to 3 days.
