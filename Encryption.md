@@ -6,6 +6,8 @@ Birch.initialize("API_KEY", publicKey: "YOUR_PUBLIC_ENCRYPTION_KEY")
 
 # General Architecture
 
+![image](https://user-images.githubusercontent.com/381273/208305650-9a8623e1-1d13-4cdb-ab7e-ec3f2e94837f.png)
+
 Birch uses 2048 bit RSA keys as well as AES256 to provide device level encryption.
 
 1. The RSA private key is **ONLY** stored on the Birch server.
